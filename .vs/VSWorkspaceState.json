@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CustomerService",
+    "\\CustomerService\\Controllers",
+    "\\CustomerService\\Models",
+    "\\OrderService",
+    "\\OrderService\\Models",
+    "\\ProductService",
+    "\\ProductService\\Controllers",
+    "\\ProductService\\Data",
+    "\\ProductService\\Models"
+  ],
+  "SelectedNode": "\\OrderService\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
